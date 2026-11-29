@@ -1,0 +1,5 @@
+study,condition,outcome,effect_percentage_points,se_percentage_points,approx_ci_low,approx_ci_high,source
+Math,GPT Base,Practice,13.7,3.1,7.62,19.78,https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/
+Math,GPT Tutor,Practice,36.1,3.2,29.83,42.37,https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/
+Math,GPT Base,Exam,-5.4,2.2,-9.71,-1.09,https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/
+Math,GPT Tutor,Exam,-0.4,1.3,-2.95,2.15,https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/
