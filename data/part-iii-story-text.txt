@@ -1,0 +1,36 @@
+Are we learning more, or just finishing faster?
+Three experiments. Different learning contexts. One question: what can we do independently after using AI?
+By Javier Bejarano Jimenez · Carnegie Mellon University
+
+The assignment is finished. Did you actually learn?
+Imagine you have a programming assignment due tonight. AI can generate a solution in seconds. But tomorrow, when you need to solve a similar problem without help, will you know where to start? This is a hypothetical situation. Three randomized experiments in coding, mathematics and physics offer different pieces of evidence.
+
+01 — Coding: finishing is not mastery
+In a study of 52 experienced Python users learning the unfamiliar Trio library, 26 were assigned to each condition. All 26 AI-assisted participants completed the second task, compared with 22 without AI. Yet the AI group scored 4.15 points lower on the subsequent 27-point quiz, equivalent to 15.4 percentage points (p = .01). The researchers did not find a statistically significant overall time advantage. Source: Shen and Tamkin (2026), revised November 23, section 5.2.2.
+
+02 — The way people use AI matters
+The coding study also identified six interaction patterns. Three lower-scoring patterns averaged below 40% on the quiz; three higher-scoring patterns averaged at least 65%. These categories were identified after observing behavior, rather than randomly assigned. They suggest a useful hypothesis about active engagement, not a causal ranking of prompts. Source: Shen and Tamkin (2026), section 6.
+
+03 — Mathematics: what happens when AI is removed?
+A randomized experiment across approximately 50 classes at a Turkish high school involved nearly 1,000 students. The control group used ordinary study resources, GPT Base provided a conventional chat interface, and GPT Tutor provided teacher-informed hints and safeguards. The following chart compares each AI condition with its own no-AI control within each phase. Source: Bastani et al. (2025), Table 1.
+
+04 — Practice gains do not automatically transfer
+GPT Base improved practice performance by 13.7 percentage points, but the later unaided exam effect was −5.4 percentage points. GPT Tutor improved practice by 36.1 points; its exam effect was −0.4 points, statistically indistinguishable from zero. I calculated approximate 95% intervals using the published classroom-clustered standard errors: estimate ± 1.96 × standard error. These are normal-approximation intervals, not new regressions. The four estimates are not a test of the difference between the two phases. The tutor result does not prove equivalence or an exam benefit. Source: Bastani et al. (2025), Table 1; derived calculations.
+
+05 — Physics: a tutor can support learning
+In a Harvard physics crossover experiment, 194 students were eligible for analysis. Small peer groups were assigned to opposite sequences: class then AI tutor, or AI tutor then class. Each lesson had a pre-test and a post-test. The tutor replaced the classroom activity for that lesson; it was not additional tutoring. The pooled pre-test median was 2.75, the classroom post-test median was 3.50, and the tutor post-test median was 4.50. Differences from the pooled baseline were 0.75 and 1.75 points, giving a ratio of 2.33. These are differences between aggregate medians, not paired individual gains. Source: Kestin et al. (2025), Methods and Results.
+
+06 — Time is another piece of evidence
+The median measured AI-tutor time was 49 minutes. Seventy percent of AI-tutor time observations were below 60 minutes, and 30% above. The classroom's 60 minutes is an assumed instructional benchmark, not a measured median. This comparison does not establish an individual time saving. Source: Kestin et al. (2025), Results: Time on task.
+
+07 — Three experiments, three different comparisons
+The coding experiment compares AI-assisted coding with coding alone. The mathematics experiment compares two AI practice tools with ordinary study resources, followed by an unaided exam. The physics experiment compares a purpose-built tutor with active classroom instruction. Their results cannot be pooled as a single effect because the tasks, participants, outcome measures and controls differ. Physics also lacks an independent-study group without AI. None of these experiments establishes long-term learning across all subjects.
+
+08 — Make your next AI session a learning session
+Try the problem yourself first. Ask AI for a hint or an explanation rather than a finished answer. Explain the solution in your own words. Then close AI and attempt a new problem independently. These are practical suggestions informed by the evidence, not a tested universal prescription.
+
+References and transparency
+Shen, J. H., & Tamkin, A. (2026). How AI impacts skill formation. arXiv:2601.20245v3 (November 23). https://arxiv.org/html/2601.20245v3
+Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122. https://doi.org/10.1073/pnas.2422633122
+Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458. https://doi.org/10.1038/s41598-025-97652-6
+All graphics are original redrawings of reported aggregate data. No individual-level reanalysis is claimed. ChatGPT assisted with research verification, calculations, writing, visualization development and website implementation. The interview feedback was provided by me. Methods, data and design documentation: final-project-part-three.html.
