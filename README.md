@@ -1,50 +1,39 @@
-
 # Javier Bejarano | Telling Stories with Data
 
-[Home](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/) | [Critique by Design](critique-by-design) | [Data Viz Examples](dataviz-examples) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three)
+[Home](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/) | [Critique by Design](critique-by-design) | [Data Visualization Examples](dataviz-examples) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three)
 
-Welcome to my portfolio for **Telling Stories with Data (94-870)** at Carnegie Mellon University.
+Welcome to my portfolio for **Telling Stories with Data (94-870)** at Carnegie Mellon University. My work explores how clear visualization, thoughtful design, and careful interpretation can turn data into useful stories.
 
-This website is where I will share my data visualizations, critiques, class exercises, and final project throughout the course.
+## About me
 
-## About Me
+I'm Javier Bejarano Jimenez, a master's student in Information Systems Management (Business Intelligence and Data Analytics) at Carnegie Mellon University. I studied Computer Science and Mathematics at Allegheny College before coming to CMU.
 
-Hi! I'm Javier Bejarano Jimenez, originally from Spain. I'm currently pursuing a Master's in Information Systems Management, with a focus on Business Intelligence and Data Analytics, at Carnegie Mellon University.
+My interests include data science, machine learning, software development, and building tools that solve real problems. Outside academics, I enjoy competitive tennis.
 
-Before CMU, I studied Computer Science and Mathematics at Allegheny College. I'm interested in data science, machine learning, and software development. I enjoy building projects that solve real problems and make technology more useful.
+## Selected work
 
-Outside of school, I enjoy playing competitive tennis and working on personal projects.
+### [Critique and redesign — NOAA's Greenhouse Gas Index](critique-by-design)
 
-## What I Hope to Learn
+A visualization redesign that communicates changes in the warming influence of greenhouse gases relative to 1990. The project documents the original visualization, design critique, paper sketch, reader feedback, and final interactive Datawrapper chart.
 
-I want to improve how I communicate information through data. I have experience with programming and data analysis, but I know that finding interesting results is only part of the challenge. Being able to explain them clearly is just as important.
+[Explore the design process](critique-by-design) · [Open the interactive chart](https://datawrapper.dwcdn.net/LfzIX/1/)
 
-In this course, I hope to learn how to choose better visualizations, use colors more effectively, and create stories that people can understand without needing a technical background.
+### [AI: A Shortcut to Answers or a Tool for Learning?](final-project-part-two)
 
-After graduation, I would like to work in data science, AI, or another technical role where I can apply these skills to real-world problems.
+My final project explores the difference between completing tasks with AI and developing independent skills. The current storyboard examines experiments in Python programming and university physics, with published research data, visualizations, and feedback from readers.
 
-## Portfolio
+- [Part I — Research proposal](final-project-part-one)
+- [Part II — Storyboard and user research](final-project-part-two)
+- [Part III — Final data story](final-project-part-three) (course project in progress)
 
-This section will grow as I complete assignments and projects during the semester.
+### [Data visualization examples](dataviz-examples)
 
-### Data Visualization Critiques
+A collection of selected visualizations from the portfolio, with explanations and links to their original sources.
 
-- **Critique #1 — AI Critique:** An evaluation of a US map showing when states adopted laws giving women the right to own property.
-- [Critique by Design — NOAA Greenhouse Gas Index](critique-by-design) — Original chart, critique, sketch, feedback and final Datawrapper redesign.
+## What I learned
 
-### Workshops and Exercises
-
-- **Week 1 — Controlling Color:** The Rainbow Bars exercise, exploring how changing colors can improve a chart.
-- [Data Visualization Examples](dataviz-examples) — Future visualization work.
-
-### Final Project
-
-My final project asks **AI: Making Us Smarter or More Dependent?** I want to investigate how students should divide their time between AI tutoring, independent problem-solving, assignments, and exam preparation. Part I includes my proposed story, four sketches, and public research datasets.
-
-- [Part I — Project Proposal](final-project-part-one)
-- [Part II — Sketches and User Research](final-project-part-two)
-- [Part III — Final Visualization](final-project-part-three)
+This course helped me think beyond finding interesting results. Choosing an appropriate chart, explaining units and baselines, using color deliberately, citing sources, and listening to readers are all important parts of communicating data clearly.
 
 ---
 
-*Carnegie Mellon University | Fall 2026*
+*Carnegie Mellon University · Telling Stories with Data · Fall 2026*
