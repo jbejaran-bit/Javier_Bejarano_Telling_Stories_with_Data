@@ -230,7 +230,23 @@ I added a two-study synthesis graphic, clarified the meaning of the color palett
 
 These are proposed changes for Part III, not completed analyses. I will choose visual forms based on the available data and avoid treating larger datasets or stronger visual presentation as proof of broader causal conclusions.
 
-## 6. References and transparency
+## 6. In-class critique — November 24
+
+**Critique group 9:** Connor Young, Christine Lin, and Yash Shah.
+
+### Top three observations
+
+1. **Connor Young:** His project covered a very similar topic. Our discussion reinforced my decision to differentiate my story by focusing on different studies and learning contexts.
+2. **Christine Lin:** Suggested making the twofold learning-gain result clearer and adding more visualizations and information to strengthen the story.
+3. **Yash Shah:** Found the information clear and the story straightforward and clean.
+
+### Plans going forward
+
+For Part III, I plan to keep the clear narrative structure, explain the learning-gain calculation more visually, and explore additional data and chart types. I also want to make my analysis more distinct from other projects covering AI and education.
+
+These observations summarize our brief in-class discussion and are separate from the three anonymous user interviews above.
+
+## 7. References and transparency
 
 - Shen, J. H., & Tamkin, A. (2026). *How AI impacts skill formation*. arXiv:2601.20245v3 (November 23, 2026). [Revised research paper](https://arxiv.org/html/2601.20245v3); [Earlier Anthropic research summary, January 29, 2026](https://www.anthropic.com/research/AI-assistance-coding-skills).
 - Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports, 15*, 17458. [DOI](https://doi.org/10.1038/s41598-025-97652-6); [open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/); [authors' public data repository](https://github.com/HarvardAItutor/Study-Data-v4).
