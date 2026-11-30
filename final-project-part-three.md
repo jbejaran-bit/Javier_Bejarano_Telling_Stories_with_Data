@@ -44,7 +44,7 @@ The mathematics calculations convert coefficients and standard errors on a 0–1
 
 ## Reflections and limitations
 
-The most important design decision was to avoid treating every type of AI assistance as the same intervention. The studies have different control groups, learners, assessments and contexts. I use the final comparison to show the direction of each result rather than calculate a pooled effect. The project focuses on immediate skill acquisition and cannot establish long-term effects or prescribe a universal way to study.
+The most important design decision was to avoid treating every type of AI assistance as the same intervention. The physics tutor was purpose-built around the course material and research-based teaching principles, unlike a general-purpose chatbot. The mathematics GPT Tutor also incorporated instructional safeguards. I therefore distinguish purpose-built tutoring from asking an ordinary chatbot to behave like a tutor: the latter is a proposed study strategy, not an intervention shown to reproduce the physics result. The studies have different control groups, learners, assessments and contexts. I use the final comparison to show the direction of each result rather than calculate a pooled effect. The project focuses on immediate skill acquisition and cannot establish long-term effects or prescribe a universal way to study.
 
 I experimented with Shorthand in Part II but selected a separate GitHub Pages story for the final deliverable because it allows the visualizations, accessible text, sources and data files to remain together.
 
