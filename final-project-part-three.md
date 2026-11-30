@@ -60,3 +60,5 @@ All data visualizations are original redrawings from published statistics; no co
 - Nemuel Sereti. [Programming code displayed on a laptop](https://www.pexels.com/photo/programming-code-on-laptop-screen-6424590/). Pexels.
 - Max Fischer. [A hand writing geometric formulas in a notebook](https://www.pexels.com/photo/a-person-writing-on-the-notebook-5212341/). Pexels.
 - Yan Krukau. [Students attending a university lecture](https://www.pexels.com/photo/lecture-at-the-university-8197534/). Pexels.
+
+ChatGPT assisted with visualization development and reference checking.
