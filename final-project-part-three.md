@@ -44,15 +44,11 @@ The mathematics calculations convert coefficients and standard errors on a 0–1
 
 ## Reflections and limitations
 
-The final recommendation is conditional: if students choose to use AI, prefer tutoring-style guidance over answer generation. Ordinary study without AI remains a reasonable starting point, and the proposed sequence of starting independently has not been tested by these experiments. The example chatbot prompt is illustrative rather than equivalent to a purpose-built tutor. The coding chart explicitly distinguishes completion from speed, and the physics time chart distinguishes measured tutor time from an assumed classroom benchmark. Mathematics leads the synthesis because it offers the direct comparison with ordinary study, not because its effect sizes are comparable with the other studies.
+The final synthesis answers two separate questions: does AI help complete a task, and does it improve independent performance afterward? The two-column decision card compares coding completion and mathematics practice with later unaided assessments. The mathematics tutor improved practice but did not demonstrate better exam performance than ordinary study. The physics study compared a purpose-built tutor with active classroom instruction, not independent study. The studies differ in populations, tasks, assessments and control groups, so no pooled effect or universal ranking is claimed.
 
-The revised synthesis foregrounds the mathematics comparison between GPT Tutor and ordinary study resources without AI: +36.1 percentage points during assisted practice, but −0.4 percentage points on the unaided exam, with an interval crossing zero. The physics comparison is against active classroom instruction, not independent study. These findings motivate choosing educational AI over answer generation when using AI, without claiming that AI tutoring is universally better than studying without AI.
+The proposed solution is conditional on the learner's goal. Studying without AI remains reasonable when independent learning matters. If students choose AI, guidance rather than answer generation is an evidence-informed strategy, not a proven improvement over ordinary studying. The example prompt does not replicate a purpose-built tutor. The coding interaction patterns are observational, and the physics gain ratio describes differences between published medians, not individual gains. The classroom time benchmark is assumed, not measured. These studies do not establish long-term effects.
 
-The final synthesis groups evidence by the role of AI instead of simply listing negative and positive outcomes by subject. It highlights both the assisted mathematics practice benefit and uncertain independent exam effect for GPT Tutor, the 2.33× descriptive physics gain ratio, and the observed coding interaction patterns. The central message is that AI design and student engagement matter, while differences across experiments prevent a universal causal ranking.
-
-The most important design decision was to avoid treating every type of AI assistance as the same intervention. The physics tutor was purpose-built around the course material and research-based teaching principles, unlike a general-purpose chatbot. The mathematics GPT Tutor also incorporated instructional safeguards. I therefore distinguish purpose-built tutoring from asking an ordinary chatbot to behave like a tutor: the latter is a proposed study strategy, not an intervention shown to reproduce the physics result. The studies have different control groups, learners, assessments and contexts. I use the final comparison to show the direction of each result rather than calculate a pooled effect. The project focuses on immediate skill acquisition and cannot establish long-term effects or prescribe a universal way to study.
-
-I experimented with Shorthand in Part II but selected a separate GitHub Pages story for the final deliverable because it allows the visualizations, accessible text, sources and data files to remain together.
+I experimented with Shorthand in Part II but selected a separate GitHub Pages story for the final deliverable because it keeps visualizations, accessible text, sources and data together.
 
 ## References
 
@@ -67,4 +63,4 @@ All data visualizations are original redrawings from published statistics; no co
 - Max Fischer. [A hand writing geometric formulas in a notebook](https://www.pexels.com/photo/a-person-writing-on-the-notebook-5212341/). Pexels.
 - Yan Krukau. [Students attending a university lecture](https://www.pexels.com/photo/lecture-at-the-university-8197534/). Pexels.
 
-ChatGPT assisted with visualization development and reference checking.
+AI assistance: ChatGPT supported writing, coding, visualization development and reference checking. Claude provided editorial feedback and a decision-card design reference.
