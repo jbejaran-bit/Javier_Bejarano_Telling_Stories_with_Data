@@ -54,7 +54,12 @@ I experimented with Shorthand in Part II but selected a separate GitHub Pages st
 - Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences*, 122, e2422633122. [DOI](https://doi.org/10.1073/pnas.2422633122) · [Table 1 and full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/).
 - Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports*, 15, 17458. [DOI](https://doi.org/10.1038/s41598-025-97652-6).
 
-All visuals are original redrawings from published statistics; no third-party photographs or copied figures are used.
+All data visualizations are original redrawings from published statistics; no copied research figures are used. The final story uses illustrative photographs under the [Pexels License](https://www.pexels.com/license/), not photographs of study participants.
+
+- Yaroslav Shuraev. [Students studying with laptops and books in a library](https://www.pexels.com/photo/students-studying-at-the-library-6281030/). Pexels.
+- Nemuel Sereti. [Programming code displayed on a laptop](https://www.pexels.com/photo/programming-code-on-laptop-screen-6424590/). Pexels.
+- Max Fischer. [A hand writing geometric formulas in a notebook](https://www.pexels.com/photo/a-person-writing-on-the-notebook-5212341/). Pexels.
+- Yan Krukau. [Students attending a university lecture](https://www.pexels.com/photo/lecture-at-the-university-8197534/). Pexels.
 
 ## AI acknowledgment
 
