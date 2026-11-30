@@ -44,6 +44,8 @@ The mathematics calculations convert coefficients and standard errors on a 0–1
 
 ## Reflections and limitations
 
+The final synthesis groups evidence by the role of AI instead of simply listing negative and positive outcomes by subject. It highlights both the assisted mathematics practice benefit and uncertain independent exam effect for GPT Tutor, the 2.33× descriptive physics gain ratio, and the observed coding interaction patterns. The central message is that AI design and student engagement matter, while differences across experiments prevent a universal causal ranking.
+
 The most important design decision was to avoid treating every type of AI assistance as the same intervention. The physics tutor was purpose-built around the course material and research-based teaching principles, unlike a general-purpose chatbot. The mathematics GPT Tutor also incorporated instructional safeguards. I therefore distinguish purpose-built tutoring from asking an ordinary chatbot to behave like a tutor: the latter is a proposed study strategy, not an intervention shown to reproduce the physics result. The studies have different control groups, learners, assessments and contexts. I use the final comparison to show the direction of each result rather than calculate a pooled effect. The project focuses on immediate skill acquisition and cannot establish long-term effects or prescribe a universal way to study.
 
 I experimented with Shorthand in Part II but selected a separate GitHub Pages story for the final deliverable because it allows the visualizations, accessible text, sources and data files to remain together.
