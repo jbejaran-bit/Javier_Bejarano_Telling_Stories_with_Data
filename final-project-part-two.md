@@ -93,7 +93,7 @@ This is an improvement in lesson assessment scores, not twice the overall grade 
 <small>Source: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/">Kestin et al. (2025), Results: Time on task</a>. Rounded shares as reported; the classroom benchmark is 75 minutes minus 15 minutes of tests.</small>
 </div>
 
-The tutor's median measured time was 49 minutes, compared with 60 minutes allotted to the classroom activity. This is context for the learning result, not a precise estimate of individual time savings.
+The measured median AI tutoring session lasted 49 minutes. This is the time spent using the tutor, not the time needed to master the material or complete the final test. Chapter 4 describes the same physics experiment as Chapter 3. The 60-minute classroom benchmark is an assumption based on the allotted class time, not a measured classroom median. The final story retains only the measured tutor-session median.
 
 ### Chapter 5 — What should students do?
 
@@ -140,7 +140,7 @@ I want to find out whether students can understand the difference between **gett
 
 ### Recruitment
 
-I collected feedback from three participants, including university students who represent the intended audience. I sought readers who could evaluate the relevance of the story to studying and give feedback on its clarity without needing expertise in the research methods. Their responses are reported anonymously as Interview 1, Interview 2, and Interview 3. The labels intentionally omit identifying academic details. Participation was voluntary.
+I collected feedback from three participants, including university students who represent the intended audience. Their experience with studying makes their feedback useful for understanding whether the story is relevant to students and whether its conclusions are clear without a technical explanation. I refer to them as Participant 1, Participant 2 and Participant 3. I do not include names, specific programs or other identifying details. Participation was voluntary. More specific individual demographic descriptions are not documented here, so I do not assign them to individual participants.
 
 ### Interview script
 
@@ -156,79 +156,54 @@ I collected feedback from three participants, including university students who 
 
 The interview protocol was designed to show the draft, allow participants to respond before explaining the intended message, and record anonymous feedback. The feedback evaluates the communication of the story, not the effectiveness of AI itself.
 
+### What I wanted to evaluate
+
+The main question for the interviews was whether the story communicated the difference between finishing a task with AI and actually learning something. I used the questions above to evaluate the main message, the interpretation of the evidence, and possible improvements. In retrospect, I would also ask readers directly: “Does completing more tasks with AI mean you learn more?”, “Is an AI tutor better than studying independently based on this evidence?”, and “How would you use AI when preparing for an exam?” These are proposed follow-up questions, not additional interviews or responses.
+
 ## 4. Interview findings
 
-All feedback below is paraphrased from my interview notes; verbatim quotations were not recorded for this write-up. I do not attribute statements to participants that they did not report.
+The following summaries are paraphrased from my interview notes. No verbatim quotations or additional participant responses are claimed.
 
-### Interview 1
+### Participant 1
 
-The first participant had a generally positive impression of the visualizations but questioned how the reported learning improvement was measured and whether the study included the right comparison group. Their feedback is paraphrased below.
+The participant liked the visualizations but wanted to understand how the physics learning gain was calculated. They also questioned whether comparing an AI tutor with classroom instruction was enough to establish the benefits of AI, and suggested comparing it with independent study without AI.
 
-| Feedback topic | Interview 1 |
+**What this means for my story:** A higher score with an AI tutor than in a classroom does not necessarily mean AI improves learning compared with studying independently. The comparison was not sufficient to answer my main question.
+
+### Participant 2
+
+The participant liked the project overall but felt the two subjects were too narrow for the title. They found several graphs similar and suggested additional evidence or a more independent analysis.
+
+**What this means for my story:** The coding and physics experiments show different outcomes, but two studies are not enough to conclude when AI helps students learn. I needed more evidence and a narrower conclusion based on what the studies actually measured.
+
+### Participant 3
+
+The participant found most of the content clear but thought the story relied too heavily on text and similar bar charts. They suggested more meaningful use of color, more data and a stronger concluding visualization connecting the studies.
+
+**What this means for my story:** The reader should be able to see the difference between assisted task performance and independent learning in the visualizations, rather than having to infer it from separate paragraphs.
+
+### Main takeaway from the interviews
+
+My main takeaway is that the original story did not yet give students enough evidence to decide when using AI helps them learn and when it mainly helps them finish a task. The coding study showed the difference between completing a task and performing independently afterward, but the physics study answered a different question: whether a purpose-built AI tutor performed better than classroom instruction.
+
+The feedback encouraged me to investigate whether the type of AI matters and whether AI tutoring improves learning compared with studying independently. It also showed why I needed a clearer conclusion that students could apply when studying. These are my interpretations of the feedback, not claims that participants answered questions that were not asked.
+
+## 5. Revisions in response to feedback
+
+The initial storyboard above documents the Part II draft. The following table explains how the feedback was addressed in the final Part III story.
+
+| Feedback | Change in the final story |
 | --- | --- |
-| Overall impression | Generally positive about the visualizations. |
-| Confusing result | The participant wanted to know how the reported twofold learning gain was calculated. |
-| Missing comparison | They suggested comparing AI tutoring with independent study without AI, rather than only with classroom instruction. |
-| Alternative explanation | They questioned whether the result reflected a benefit of AI itself or the relative effectiveness of the classroom instruction. |
+| Physics comparison and twofold learning gain were unclear. | Explain that both groups experienced both methods in different lessons. Show the shared pre-test median (2.75), classroom post-test median (3.50), AI tutor post-test median (4.50) and calculated ratio (2.33). Clarify that these are differences between medians, not individual gains. |
+| Independent study without AI was missing. | Add psychology and economics experiments that each hold study time constant within the experiment and compare AI-supported study with textbook-only study. Explain why their findings are mixed. |
+| The evidence was too narrow for the question. | Expand from two to five experiments, adding mathematics, psychology and economics. The mathematics experiment distinguishes a regular chatbot from a tutor designed to provide guidance. |
+| Charts needed to communicate the central distinction more clearly. | Separate coding task completion from the unaided quiz; show mathematics practice and unaided exam results in an interactive chart; retain direct labels, sources and explanations of statistical uncertainty. |
+| Learning time needed more context. | Explain that 49 minutes is the median time spent in an AI tutor session, not the time to master the material or complete the final test. Remove the separate classroom-time comparison from the final story. |
+| The conclusion needed a practical call to action. | Add decision panels distinguishing finishing a task from learning a skill, alongside example prompts for requesting guidance rather than answers. Encourage students to test themselves without AI. |
 
-### Interview 2
+The final project uses published aggregate statistics and transparent calculations, rather than claiming a new analysis of individual-level records. The expanded evidence supports a more useful conclusion, but does not establish a universal ranking of study methods or long-term learning effects.
 
-The second participant had a positive overall impression of the project, but questioned whether the evidence was broad enough to support the story's title. Their feedback is paraphrased below.
-
-| Feedback topic | Interview 2 |
-| --- | --- |
-| Overall impression | The project and visualizations were generally good. |
-| Visual variety | Several graphs felt too similar in their presentation. |
-| Scope | The data focused on relatively narrow learning contexts, limiting the strength of broader conclusions. |
-| Title and expectations | The title created expectations of a broader investigation into AI and learning than the current evidence delivered. |
-| Originality | The story felt more like a summary and interpretation of existing research than an original data-driven investigation. |
-| Suggested improvement | Explore larger datasets or evidence from additional subject areas and develop a more independent analysis for Part III. |
-
-### Interview 3
-
-The third participant had a positive overall impression, but felt that the project needed a stronger visual storytelling approach. Their feedback is paraphrased below.
-
-| Feedback topic | Interview 3 |
-| --- | --- |
-| Overall impression | Most of the content looked good, but the data and visual presentation could be more substantial. |
-| Visual storytelling | The project felt like a written story with a few bar charts rather than a story driven by visualizations. |
-| Use of color | Some visualizations lacked color or a clear meaning behind the colors. The participant suggested using color deliberately to communicate meaning, as discussed in class. |
-| Depth of data | The two academic subjects provided a relatively limited evidence base. |
-| Suggested improvement | Add more data or build a stronger concluding visualization that connects the two subjects. Develop a more robust visual analysis rather than relying on a few separate charts. |
-
-### Research synthesis
-
-All three participants were generally positive about the project, but each identified opportunities for improvement. Interview 1 focused on the interpretation of learning gains and the missing independent-study comparison. Interviews 2 and 3 both questioned the breadth of the evidence and the variety of visualizations. Interview 2 also emphasized originality and whether the title overpromises, while Interview 3 emphasized meaningful color choices and a stronger visual narrative.
-
-The interviews helped me identify whether readers understood the difference between completing a task with AI and learning to perform independently. The first interview showed that the physics comparison did not fully answer my question about independent study. The other two interviews indicated that the evidence and visual presentation were too narrow to support a broad conclusion. In Part III, I will address these gaps by seeking comparisons with independent study, clarifying the outcomes measured and using visualizations that distinguish assisted performance from unaided learning.
-
-## 5. Design revisions and plans for Part III
-
-### Changes implemented after Interview 1
-
-| Peer feedback | Revision implemented |
-| --- | --- |
-| The twofold learning gain was unclear. | Replaced the relative comparison with a chart showing the published assessment medians, calculated gains, and their ratio. |
-| Independent study without AI was missing from the comparison. | Added an explicit explanation of the missing comparison group. |
-| Classroom effectiveness could explain part of the difference. | Clarified that the experiment compares two learning methods and does not establish that the instructor was ineffective. |
-
-### Initial responses to Interviews 2 and 3
-
-I added a two-study synthesis graphic, clarified the meaning of the color palette, introduced a unit chart for coding-task completion and a proportional chart for time on task, and updated the coding result to the revised November 23 paper. These are first-pass responses to the feedback; Part III will develop a more substantial visual analysis and investigate additional data.
-
-### Remaining improvements for Part III
-
-| Feedback or design goal | Planned action |
-| --- | --- |
-| Interviews 2 and 3: Repetitive charts and text-heavy storytelling | Build a visual-first narrative with shorter text, stronger chart annotations, and different chart forms where appropriate. Let each visualization answer a distinct question. |
-| Interview 3: Color lacks consistent meaning | Use a consistent palette for learning conditions and reserve warning colors, such as muted red, for clearly identified negative outcomes or cautions. Use labels as well as color so the story remains accessible. |
-| Interviews 2 and 3: Limited evidence | Explore larger datasets, additional academic subjects, or richer data within the two existing studies. Narrow the title and conclusions if the evidence remains limited. |
-| Interview 2: Project resembles a research summary | Seek accessible raw or supplementary data and conduct an original analysis of differences by task, learning context, or type of AI assistance, where supported by the data. |
-| Interview 3: Weak connection between the studies | Expand the initial concluding visual synthesis to compare learning contexts, AI roles, and direction of outcomes using additional evidence where appropriate. Keep different score scales separate rather than combining incompatible results into a single numerical estimate. |
-| Interview 1: Missing independent-study comparison | Look for complementary evidence with an independent-study control without AI. Retain the limitation if suitable evidence is unavailable. |
-| Final design and testing | Improve transitions, typography, visual hierarchy, and mobile readability. Test whether readers can understand the story from the visualizations and captions alone. |
-
-These are proposed changes for Part III, not completed analyses. I will choose visual forms based on the available data and avoid treating larger datasets or stronger visual presentation as proof of broader causal conclusions.
+[See the final data story](ai-learning-final.html) · [Read Part III design decisions and limitations](final-project-part-three)
 
 ## 6. In-class critique — November 24
 
@@ -246,4 +221,4 @@ These observations are separate from the three anonymous user interviews. They i
 - Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports, 15*, 17458. [DOI](https://doi.org/10.1038/s41598-025-97652-6); [open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/); [authors' public data repository](https://github.com/HarvardAItutor/Study-Data-v4).
 - [Part I proposal](final-project-part-one).
 
-*ChatGPT assisted with visualization development.*
+**AI assistance:** ChatGPT assisted with finding and checking references, developing and revising visualizations, editing the write-up, and organizing the research synthesis and website. Claude provided editorial feedback and a decision-card design reference during the final project. Source checking was AI-assisted; the interview notes and original research should be reviewed by the author.
