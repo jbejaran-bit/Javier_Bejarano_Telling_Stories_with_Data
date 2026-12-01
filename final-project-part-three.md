@@ -8,31 +8,47 @@
 
 [Open the standalone story](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/ai-learning-final.html) · [GitHub repository](https://github.com/jbejaran-bit/Javier_Bejarano_Telling_Stories_with_Data)
 
-## Changes since Part II
+## Project summary and main question
 
-In Part I, I proposed exploring how AI affects education. Part II narrowed the evidence to Python and physics and helped me understand what readers needed from the visualizations. The three interviews and the in-class critique revealed two major issues: the story needed a clearer explanation of the results and a more substantial evidence base.
+My story asks whether AI helps us understand new material or simply helps us finish tasks. I wanted to answer a question that is relevant to university students: if I use AI to complete an assignment today, will I be able to solve a similar problem on my own tomorrow?
 
-For the final story, I expanded the evidence from two experiments to five. The mathematics experiment adds a no-AI comparison and an independent exam. Two further experiments compare AI tutoring with textbook-based independent study under equal study-time conditions within each experiment. The coding interaction patterns provide exploratory evidence about how students use AI. Together, these studies help distinguish completing a task from learning to perform it independently, without assuming that results from different settings are directly comparable.
+I started with coding and physics in Part II. The coding experiment showed that completing more tasks with AI does not necessarily translate into better independent quiz performance. However, the physics experiment compared an AI tutor with classroom instruction, not with studying independently. To answer my question more directly, I expanded the final story to five experiments, including mathematics, psychology and economics.
 
-| Feedback from Part II | Change in final story |
+My conclusion is that AI can help with completing tasks, but the evidence that it improves learning compared with studying independently is limited and mixed. How we use AI may matter, and the evidence does not support the same recommendation for every student.
+
+## Intended audience and user research
+
+My intended audience is university students who use AI for assignments or to prepare for exams. I wanted the story to be useful both to students who need to finish a task and to students who want to master a skill. These are two possible reading needs, not additional interview participants.
+
+In Part II, I collected feedback from three participants, including university students who represent this audience. Their experience studying makes their feedback relevant to the question of whether the story helps students make better decisions about using AI. I also received feedback during the in-class critique. I report the participants anonymously and omit names, specific academic programs and other identifying details. Individual demographic details are not documented here. The following findings are paraphrased from the existing interview notes, not new interviews or verbatim quotes. See the [Part II research protocol and findings](final-project-part-two).
+
+The main takeaway from the interviews was that the original story did not provide enough evidence to help students distinguish when AI helps them learn from when it mainly helps them complete a task. One participant questioned the physics comparison and suggested comparing AI tutoring with independent study. The other two questioned whether the evidence was broad enough and whether the visualizations communicated the message clearly. This made me reconsider what the story needed to answer, rather than simply making the charts look better.
+
+## How I addressed the feedback
+
+| Feedback or issue | What I changed and why |
 | --- | --- |
-| The physics learning-gain calculation was unclear. | Retained the explicit shared baseline, both score differences, and their ratio, with a warning about aggregate medians. |
-| Independent study without AI was missing. | Added mathematics and two equal-time independent-study experiments; retained the limitation of the physics comparison. |
-| The project title suggested broad conclusions from narrow evidence. | Expanded to five experiments across coding, mathematics, physics and independent study; distinguished populations, outcomes and comparison conditions. |
-| The graphs looked too similar. | Used participant squares, a branching study-design diagram, grouped diverging bars, horizontal bars, directly labeled numerical comparisons and decision panels. |
-| Colors did not always convey meaning. | Used red to identify unfavorable outcomes, green to highlight favorable measured outcomes, and blue for classroom comparisons or task completion where labeled. |
-| The story felt like a summary of existing research. | Calculated mathematics treatment-effect intervals from published regression coefficients and clustered standard errors and made the calculations available. |
-| The group found the story straightforward. | Preserved a clear sequence and direct labels rather than adding unnecessary decoration. |
-
-## Intended audience
-
-My intended audience is university students who already use AI or are deciding how to use it for assignments and studying. The interviews suggested that these readers want a quick explanation of what the numbers actually mean, not a long methodological introduction. I therefore begin with a familiar coding scenario and use short explanations beside each chart.
-
-Readers with a quantitative background can inspect the reported estimates and the calculation dataset. Readers without that background can follow the annotations, such as the difference between completing a coding task and scoring well on an independent quiz. I do not assume that all readers are studying programming or physics, so mathematics and independent-study experiments offer additional contexts. A student rushing to finish an assignment and a student preparing for an exam represent two different reading needs, not additional interview participants. The final decision panels address both goals.
+| The physics crossover design was confusing. | Explained that both groups experienced both learning methods in different lessons. The comparison is between AI-tutor-only and active-classroom-only lessons, not between two groups permanently using different methods. |
+| The twofold physics learning gain was unclear. | Displayed the pooled pre-test median of 2.75, classroom post-test median of 3.50 and AI-tutor post-test median of 4.50. The ratio (4.50 − 2.75) / (3.50 − 2.75) = 2.33 compares changes from the shared median, not individual student gains. |
+| The meaning of the 49 minutes was unclear. | Identified it as the median duration of an AI tutor session in the same physics study. It is not time to mastery or test completion. Removed the separate classroom-time chart and used this result to introduce the question of equal study time. |
+| Independent study was missing. | Added the psychology and economics experiments, which each hold study time constant within the experiment (20 and 25 minutes respectively). They address whether AI-supported study is better than studying with a textbook alone. |
+| The evidence was too narrow for the title. | Expanded from two to five experiments. Mathematics also allows readers to compare a regular chatbot with an AI tutor designed to provide guidance. I distinguish outcomes and comparison groups rather than treating all five experiments as interchangeable. |
+| The graphs felt repetitive and the story relied too much on text. | Used participant squares, a branching experiment diagram, an interactive practice/exam chart, horizontal bars, directly labeled numerical comparisons and decision panels. Each visualization answers a different question. |
+| Colors lacked clear meaning. | Used red to highlight unfavorable results, green for favorable measured results and blue for labeled comparisons. Direct labels explain the meaning without relying on color alone. |
+| The project felt like a summary of existing research. | Calculated percentage-point differences, a physics median-gain ratio and approximate mathematics confidence intervals from published results. Linked the underlying calculations and made clear that these are secondary calculations, not an original individual-level analysis. |
+| The story needed a clear call to action. | Added decision panels and examples of how to request hints, explanations and feedback instead of answers, then practice independently. The advice directly addresses students' learning goals. |
 
 ## Design decisions and analysis
 
-The standalone HTML story uses a responsive layout with a restrained navy, blue, green and red palette. Every quantitative chart has direct labels and a nearby source. The mathematics effect plot uses a shared zero reference, directly labeled bars and expandable approximate confidence intervals, because a small estimated effect with substantial uncertainty should not be interpreted as proof of no difference. I use separate visual forms for the physics and coding outcomes because they do not share units or comparable controls. The reader moves from a familiar assignment scenario to the coding and mathematics comparisons, then to physics, equal-time independent study, and practical decision panels. Navigation links let readers jump between topics; expandable statistical details keep the main story readable while retaining uncertainty and calculation notes.
+I chose a standalone GitHub Pages story after experimenting with Shorthand because it lets me combine responsive charts, accessible text, sources and calculation data in one place. The visual progression follows the questions a student might ask.
+
+- **Coding:** Participant squares make it easy to compare the number of developers completing the task (26/26 with AI versus 22/26 without). A separate annotation shows the later quiz result, so task completion is not mistaken for learning.
+- **Mathematics:** The study-design diagram explains the three study methods. An interactive chart lets readers switch between practice and the exam without AI. Both views compare scores against the no-AI reference, with explicitly labeled axis ranges. The exam view is selected by default because independent learning is the main question. Expandable confidence intervals explain why the small AI-tutor exam estimate is uncertain.
+- **Physics:** A directly labeled bar chart shows the changes from the shared pre-test median. The accompanying text explains the crossover design and the limits of the 2.33-times comparison.
+- **Independent study:** Separate psychology and economics graphics show results in their original units. I do not combine them because the tests, participants and study conditions differ.
+- **Conclusion:** Decision panels bring the evidence together around the reader's goal: completing a task or learning a skill. The example prompts turn the conclusion into something students can use.
+
+The layout uses a consistent visual hierarchy, nearby citations, short explanations, navigation links and expandable calculation details. Readers who want a quick answer can follow the charts and captions; those interested in the methods can inspect the estimates and data. This design addresses the two audience needs without claiming that the final version was tested in additional interviews.
 
 ### Reproducibility
 
@@ -46,9 +62,9 @@ The mathematics calculations convert coefficients and standard errors on a 0–1
 
 The final synthesis answers two separate questions: does AI help complete a task, and does it improve independent performance afterward? The two-column decision card compares coding completion and mathematics practice with later unaided assessments. The mathematics tutor improved practice but did not demonstrate better exam performance than ordinary study. The physics study compared a purpose-built tutor with active classroom instruction, not independent study. The two independent-study experiments provide mixed evidence: Slade and Hyk found no statistically clear difference among three methods (p = .534), while Fischer, Rau and Rilke reported a pooled AI-access effect of +0.23 standard deviations versus textbook-only study. The studies differ in populations, tasks, assessments and control groups, so no pooled effect across studies or universal ranking is claimed.
 
-The proposed solution is conditional on the learner's goal. Studying without AI remains reasonable when independent learning matters. If students choose AI, guidance rather than answer generation is an evidence-informed strategy, not a proven improvement over ordinary studying. The example prompt does not replicate a purpose-built tutor. The coding interaction patterns are observational, and the physics gain ratio describes differences between published medians, not individual gains. The tutor session median was 49 minutes; no assumed classroom-duration benchmark is used in the final story. The Fischer subgroup comparisons are exploratory, with limited power and no multiple-testing adjustment. These studies do not establish long-term effects.
+My practical recommendation is to decide what I want to achieve before opening AI. If I want to master a skill, I can ask for hints, explain my reasoning and then try a new problem without AI. Studying independently remains a reasonable option. Guidance is an evidence-informed strategy, not a proven improvement over ordinary studying. The example prompt does not replicate a purpose-built tutor. The coding interaction patterns are observational, and the physics gain ratio describes differences between published medians, not individual gains. The tutor session median was 49 minutes; no assumed classroom-duration benchmark is used in the final story. The Fischer subgroup comparisons are exploratory, with limited power and no multiple-testing adjustment. These studies do not establish long-term effects.
 
-I experimented with Shorthand in Part II but selected a separate GitHub Pages story for the final deliverable because it keeps visualizations, accessible text, sources and data together.
+My final message is: **Use AI to help you think, not to think for you.** This is a practical recommendation, not a claim that AI tutoring is always better. I have documented the design revisions, but I do not claim that a new round of user testing established their effectiveness.
 
 ## References
 
@@ -65,4 +81,4 @@ All data visualizations are original redrawings from published statistics; no co
 - Max Fischer. [A hand writing geometric formulas in a notebook](https://www.pexels.com/photo/a-person-writing-on-the-notebook-5212341/). Pexels.
 - Yan Krukau. [Students attending a university lecture](https://www.pexels.com/photo/lecture-at-the-university-8197534/). Pexels.
 
-AI assistance: ChatGPT assisted with references, graphs, writing and website/documentation edits. Claude provided editorial feedback and a decision-card design reference. The final story and conclusions should be reviewed by me before submission.
+AI assistance: ChatGPT assisted with references, graphs, writing and website/documentation edits. Claude provided editorial feedback and a decision-card design reference. Source checking was AI-assisted. The author should review the original studies, interview notes and final conclusions before submission.
