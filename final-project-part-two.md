@@ -200,7 +200,7 @@ The third participant had a positive overall impression, but felt that the proje
 
 All three participants were generally positive about the project, but each identified opportunities for improvement. Interview 1 focused on the interpretation of learning gains and the missing independent-study comparison. Interviews 2 and 3 both questioned the breadth of the evidence and the variety of visualizations. Interview 2 also emphasized originality and whether the title overpromises, while Interview 3 emphasized meaningful color choices and a stronger visual narrative.
 
-The main takeaway from the interviews is that the final story should not simply present research results alongside text. The visualizations should lead the reader through the evidence, show how the studies relate, and make the limitations clear. The feedback points toward improving the topic's depth, presentation, and scope. Their priorities differed: Interview 1 emphasized methodological clarity; Interviews 2 and 3 emphasized the story's breadth and visual quality.
+The interviews helped me identify whether readers understood the difference between completing a task with AI and learning to perform independently. The first interview showed that the physics comparison did not fully answer my question about independent study. The other two interviews indicated that the evidence and visual presentation were too narrow to support a broad conclusion. In Part III, I will address these gaps by seeking comparisons with independent study, clarifying the outcomes measured and using visualizations that distinguish assisted performance from unaided learning.
 
 ## 5. Design revisions and plans for Part III
 
@@ -232,19 +232,13 @@ These are proposed changes for Part III, not completed analyses. I will choose v
 
 ## 6. In-class critique — November 24
 
-**Critique group 9:** Connor Young, Christine Lin, and Yash Shah.
+Three classmates provided feedback during the in-class critique. Their observations are summarized anonymously:
 
-### Top three observations
+- One classmate discussed a similar topic, encouraging me to distinguish my story through different studies and learning contexts.
+- Another suggested explaining the physics learning-gain calculation more clearly and adding more visual evidence.
+- Another found the information clear and the story straightforward.
 
-1. **Connor Young:** His project covered a very similar topic. Our discussion reinforced my decision to differentiate my story by focusing on different studies and learning contexts.
-2. **Christine Lin:** Suggested making the twofold learning-gain result clearer and adding more visualizations and information to strengthen the story.
-3. **Yash Shah:** Found the information clear and the story straightforward and clean.
-
-### Plans going forward
-
-For Part III, I plan to keep the clear narrative structure, explain the learning-gain calculation more visually, and explore additional data and chart types. I also want to make my analysis more distinct from other projects covering AI and education.
-
-These observations summarize our brief in-class discussion and are separate from the three anonymous user interviews above.
+These observations are separate from the three anonymous user interviews. They informed my plans for Part III.
 
 ## 7. References and transparency
 
