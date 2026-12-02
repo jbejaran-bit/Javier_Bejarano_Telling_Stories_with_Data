@@ -68,17 +68,18 @@ My final message is: **Use AI to help you think, not to think for you.** This is
 
 ## References
 
-- Fischer, M., Rau, H. A., & Rilke, R. M. (2025). *AI tutoring enhances student learning without crowding out reading effort* (IZA Discussion Paper No. 18338). [Working paper](https://docs.iza.org/dp18338.pdf).
-- Slade, J. J., & Hyk, A. (2025). AI tutors and open-source textbooks: Bridging the gap in digital learning. [DOI](https://doi.org/10.1177/10711813251369397).
+### Reader feedback and design revisions
+
+The [Part II interview findings](final-project-part-two#4-interview-findings) and [in-class critique notes](final-project-part-two#6-in-class-critique--november-24) document the reader feedback discussed in this write-up.
+
+### Studies discussed in Part III
+
 - Shen, J. H., & Tamkin, A. (2026). *How AI impacts skill formation*. arXiv:2601.20245v3 (November 23). [Full text](https://arxiv.org/html/2601.20245v3).
 - Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences*, 122, e2422633122. [DOI](https://doi.org/10.1073/pnas.2422633122) · [Table 1 and full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/).
 - Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports*, 15, 17458. [DOI](https://doi.org/10.1038/s41598-025-97652-6).
+- Slade, J. J., & Hyk, A. (2025). AI tutors and open-source textbooks: Bridging the gap in digital learning. [DOI](https://doi.org/10.1177/10711813251369397).
+- Fischer, M., Rau, H. A., & Rilke, R. M. (2025). *AI tutoring enhances student learning without crowding out reading effort* (IZA Discussion Paper No. 18338). [Working paper](https://docs.iza.org/dp18338.pdf).
 
-All data visualizations are original redrawings from published statistics; no copied research figures are used. The final story uses illustrative photographs under the [Pexels License](https://www.pexels.com/license/), not photographs of study participants.
+## AI acknowledgment
 
-- Yaroslav Shuraev. [Students studying with laptops and books in a library](https://www.pexels.com/photo/students-studying-at-the-library-6281030/). Pexels.
-- Nemuel Sereti. [Programming code displayed on a laptop](https://www.pexels.com/photo/programming-code-on-laptop-screen-6424590/). Pexels.
-- Max Fischer. [A hand writing geometric formulas in a notebook](https://www.pexels.com/photo/a-person-writing-on-the-notebook-5212341/). Pexels.
-- Yan Krukau. [Students attending a university lecture](https://www.pexels.com/photo/lecture-at-the-university-8197534/). Pexels.
-
-ChatGPT assisted with references and graphs.
+ChatGPT assisted with the references for this write-up.
