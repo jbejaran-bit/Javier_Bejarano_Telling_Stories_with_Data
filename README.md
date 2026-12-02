@@ -1,6 +1,6 @@
 # Javier Bejarano | Telling Stories with Data
 
-[Home](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/) | [Critique by Design](critique-by-design) | [Data Visualization Examples](dataviz-examples) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three)
+[Home](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/) | [Critique by Design](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/critique-by-design) | [Data Visualization Examples](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/dataviz-examples) | [Final Project I](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-one) | [Final Project II](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-two) | [Final Project III](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-three)
 
 Welcome to my portfolio for **Telling Stories with Data (94-870)** at Carnegie Mellon University. My work explores how clear visualization, thoughtful design, and careful interpretation can turn data into useful stories.
 
@@ -12,21 +12,22 @@ My interests include data science, machine learning, software development, and b
 
 ## Selected work
 
-### [Critique and redesign — NOAA's Greenhouse Gas Index](critique-by-design)
+### [Does AI help us learn, or just finish?](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/ai-learning-final.html)
+
+Five experiments explore how AI affects task performance and learning.
+
+- [Read the final data story](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/ai-learning-final.html)
+- [Part III — How reader feedback shaped the final story](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-three)
+- [Part II — Storyboard and user research](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-two)
+- [Part I — Research proposal](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-one)
+
+### [Critique and redesign — NOAA's Greenhouse Gas Index](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/critique-by-design)
 
 A visualization redesign that communicates changes in the warming influence of greenhouse gases relative to 1990. The project documents the original visualization, design critique, paper sketch, reader feedback, and final interactive Datawrapper chart.
 
-[Explore the design process](critique-by-design) · [Open the interactive chart](https://datawrapper.dwcdn.net/LfzIX/1/)
+[Explore the design process](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/critique-by-design) · [Open the interactive chart](https://datawrapper.dwcdn.net/LfzIX/1/)
 
-### [AI: A Shortcut to Answers or a Tool for Learning?](final-project-part-two)
-
-My final project explores the difference between completing tasks with AI and developing independent skills. The current storyboard examines experiments in Python programming and university physics, with published research data, visualizations, and feedback from readers.
-
-- [Part I — Research proposal](final-project-part-one)
-- [Part II — Storyboard and user research](final-project-part-two)
-- [Part III — Final data story](final-project-part-three) (course project in progress)
-
-### [Data visualization examples](dataviz-examples)
+### [Data visualization examples](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/dataviz-examples)
 
 A collection of selected visualizations from the portfolio, with explanations and links to their original sources.
 
