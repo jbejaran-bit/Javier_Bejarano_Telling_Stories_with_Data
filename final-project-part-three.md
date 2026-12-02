@@ -81,4 +81,4 @@ All data visualizations are original redrawings from published statistics; no co
 - Max Fischer. [A hand writing geometric formulas in a notebook](https://www.pexels.com/photo/a-person-writing-on-the-notebook-5212341/). Pexels.
 - Yan Krukau. [Students attending a university lecture](https://www.pexels.com/photo/lecture-at-the-university-8197534/). Pexels.
 
-ChatGPT assisted with references and graphs. [Full project AI acknowledgment in Part II](https://jbejaran-bit.github.io/Javier_Bejarano_Telling_Stories_with_Data/final-project-part-two#7-references-and-transparency).
+ChatGPT assisted with references and graphs.
