@@ -82,4 +82,4 @@ The [Part II interview findings](final-project-part-two#4-interview-findings) an
 
 ## AI acknowledgment
 
-ChatGPT assisted with the references for this write-up.
+ChatGPT assisted with references.
