@@ -90,4 +90,4 @@ The [Part II interview findings](final-project-part-two#4-interview-findings) an
 
 ## AI acknowledgment
 
-ChatGPT assisted with references and with editing and implementing the study guide and revisions to this documentation. The project’s research question and personal interpretations reflect my own ideas.
+ChatGPT was used to generate graphs and help with references, as well as to assist with editing and implementing the study guide and project documentation. The project’s research question and personal interpretations reflect my own ideas.
