@@ -6,7 +6,7 @@ Welcome to my portfolio for **Telling Stories with Data (94-870)** at Carnegie M
 
 ## About me
 
-I'm Javier Bejarano Jimenez, a master's student in Information Systems Management (Business Intelligence and Data Analytics) at Carnegie Mellon University. I studied Computer Science and Mathematics at Allegheny College before coming to CMU.
+I'm Javier Bejarano Jimenez, a master's student in Information Systems Management (Business Intelligence and Data Analytics) at Carnegie Mellon University. I am also completing a B.S. in Computer Science and Mathematics at Allegheny College through the accelerated 3+2 program, with both degrees expected in December 2027.
 
 My interests include data science, machine learning, software development, and building tools that solve real problems. Outside academics, I enjoy competitive tennis.
 
